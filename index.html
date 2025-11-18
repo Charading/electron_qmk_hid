@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GPIO Toggle - HID Controller</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>GPIO8 HID Controller</h1>
+      <p class="subtitle">Control keyboard GPIO via USB HID</p>
+    </header>
+
+    <main>
+      <section class="device-section">
+        <h2>Device Configuration</h2>
+        <div class="input-group">
+          <label for="vendorId">Vendor ID (hex):</label>
+          <input type="text" id="vendorId" value="FEE5" placeholder="FEE5">
+        </div>
+        <div class="input-group">
+          <label for="productId">Product ID (hex):</label>
+          <input type="text" id="productId" value="6000" placeholder="6000">
+        </div>
+      </section>
+
+      <section class="control-section">
+        <h2>GPIO Control</h2>
+        <div class="button-group">
+          <button id="toggleGpio8" class="btn btn-primary">Toggle GPIO8</button>
+          <button id="listDevices" class="btn btn-secondary">List HID Devices</button>
+        </div>
+      </section>
+
+      <section class="log-section">
+        <h2>Activity Log</h2>
+        <div id="log" class="log"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
